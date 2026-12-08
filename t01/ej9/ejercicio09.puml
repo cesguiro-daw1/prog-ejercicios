@@ -1,0 +1,13 @@
+@startuml
+start
+:suma = 0;
+:cantidad = 0;
+:Leer numero;
+while (numero != 0) is (Sí)
+    :suma = suma + numero;
+    :cantidad = cantidad + 1;
+    :Leer numero;
+endwhile (No)
+:Escribir suma, cantidad;
+stop
+@enduml
