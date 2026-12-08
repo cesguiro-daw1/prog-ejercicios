@@ -1,0 +1,11 @@
+@startuml
+start
+:Leer celsius;
+:fahrenheit = celsius * 9 / 5 + 32;
+if (celsius <= 0) then (Sí)
+    :Escribir "Alerta: Temperatura bajo cero";
+else (No)
+endif
+:Escribir fahrenheit;
+stop
+@enduml
