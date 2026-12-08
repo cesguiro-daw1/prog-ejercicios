@@ -1,0 +1,10 @@
+@startuml
+start
+:Leer anyo;
+if ((anyo % 4 == 0 Y anyo % 100 != 0) O anyo % 400 == 0) then (Sí)
+    :Escribir "Es Bisiesto";
+else (No)
+    :Escribir "No es Bisiesto";
+endif
+stop
+@enduml
