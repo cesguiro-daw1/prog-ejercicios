@@ -1,0 +1,18 @@
+@startuml
+start
+:Leer importe;
+if (importe > 100) then (Sí)
+    :descuento = importe * 0.10;
+else (No)
+    :descuento = 0;
+endif
+:importeConDescuento = importe - descuento;
+if (importeConDescuento >= 80) then (Sí)
+    :envio = 0;
+else (No)
+    :envio = 5;
+endif
+:total = importeConDescuento + envio;
+:Escribir descuento, envio, total;
+stop
+@enduml
