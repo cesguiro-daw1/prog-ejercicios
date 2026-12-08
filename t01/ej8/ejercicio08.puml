@@ -1,0 +1,14 @@
+@startuml
+start
+:Leer n;
+:numero = 1;
+while (numero <= n) is (Sí)
+    if (numero % 2 == 0) then (Sí)
+        :Escribir numero, " Par";
+    else (No)
+        :Escribir numero, " Impar";
+    endif
+    :numero = numero + 1;
+endwhile (No)
+stop
+@enduml
