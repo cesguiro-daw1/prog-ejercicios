@@ -1,0 +1,11 @@
+@startuml
+start
+:Leer nota1, nota2, nota3;
+if (nota1 < 0 O nota1 > 10 O nota2 < 0 O nota2 > 10 O nota3 < 0 O nota3 > 10) then (Sí)
+    :Escribir "Nota no válida";
+else (No)
+    :media = (nota1 + nota2 + nota3) / 3;
+    :Escribir media;
+endif
+stop
+@enduml
