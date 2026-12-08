@@ -1,0 +1,14 @@
+@startuml
+start
+:Leer nota;
+if (nota < 5) then (Sí)
+    :Escribir "Insuficiente";
+elseif (nota < 7) then (Sí)
+    :Escribir "Aprobado";
+elseif (nota < 9) then (Sí)
+    :Escribir "Notable";
+else (No)
+    :Escribir "Sobresaliente";
+endif
+stop
+@enduml
