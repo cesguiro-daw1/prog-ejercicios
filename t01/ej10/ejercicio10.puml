@@ -1,0 +1,25 @@
+@startuml
+start
+:saldo = 500;
+repeat
+    :Escribir "1: Consultar, 2: Ingresar, 3: Retirar, 0: Salir";
+    :Leer opcion;
+    if (opcion == 1) then (Sí)
+        :Escribir saldo;
+    elseif (opcion == 2) then (Sí)
+        :Leer cantidad;
+        :saldo = saldo + cantidad;
+    elseif (opcion == 3) then (Sí)
+        :Leer cantidad;
+        if (cantidad <= saldo) then (Sí)
+            :saldo = saldo - cantidad;
+        else (No)
+            :Escribir "Error: Saldo insuficiente";
+        endif
+    elseif (opcion != 0) then (Sí)
+        :Escribir "Opción no válida";
+    else (No)
+    endif
+repeat while (opcion != 0) is (Sí) not (No)
+stop
+@enduml
