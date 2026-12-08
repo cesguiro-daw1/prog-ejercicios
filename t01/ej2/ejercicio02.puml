@@ -1,0 +1,14 @@
+@startuml
+start
+:Leer horas;
+:Leer precioHora;
+:bruto = horas * precioHora;
+if (bruto > 1000) then (Sí)
+    :retencion = bruto * 0.15;
+else (No)
+    :retencion = bruto * 0.10;
+endif
+:neto = bruto - retencion;
+:Escribir bruto, retencion, neto;
+stop
+@enduml
